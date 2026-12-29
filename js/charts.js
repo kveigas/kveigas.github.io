@@ -3,10 +3,11 @@
 import {
   ADAPTIVE_HIGH,
   ADAPTIVE_STANDARD,
+  JUDGE_AUDIT,
   QA_SUMMARY,
   QA_WORLDS,
   SCENARIOS,
-} from './evidence.js';
+} from './evidence.js?v=2026-12-judge';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 
@@ -138,7 +139,9 @@ function renderDotRows(frame, width, cfg) {
     const cy = top + i * rowH + rowH / 2;
     const g = svgEl('g', { class: 'chart-row', tabindex: 0, role: 'img', 'aria-label': row.aria }, svg);
     svgEl('rect', { x: 0, y: cy - rowH / 2, width, height: rowH, class: 'row-hit', rx: 6 }, g);
-    if (narrow) {
+    if (!row.code) {
+      text(g, 4, cy + 4, row.name, 'row-name');
+    } else if (narrow) {
       text(g, 4, cy - 3, row.code, 'row-code');
       text(g, 4, cy + 11, row.name, 'row-name row-name-sm');
     } else {
@@ -300,6 +303,45 @@ export function mountWorkerModel(panel) {
     { label: 'Dawid–Skene', numeric: true, value: (r) => `${r.accFull.toFixed(1)}%` },
     { label: 'Majority vote', numeric: true, value: (r) => `${r.accMv.toFixed(1)}%` },
     { label: 'Difference (pts)', numeric: true, value: (r) => signed(r.gap) },
+  ], rows);
+}
+
+// ---------------------------------------------------------------------------
+// DataQual: an AI judge against human raters
+
+export function mountJudgeAudit(panel) {
+  const frame = panel.querySelector('[data-chart="judge"]');
+  const rows = JUDGE_AUDIT.map(([name, judge, people, gap, low, high]) => ({ name, judge, people, gap, low, high }));
+  const range = (r) => `${signed(r.low)} to ${signed(r.high)}`;
+  responsive(frame, (width) =>
+    renderDotRows(frame, width, {
+      ariaLabel: 'How often GPT-4 and a person agree, compared with how often two people agree, by category',
+      domain: [50, 76],
+      ticks: [50, 60, 70],
+      tickFormat: (t) => `${t}%`,
+      endHeading: 'Points',
+      rows: rows.map((r) => ({
+        name: r.name,
+        link: [r.people, r.judge],
+        marks: [
+          { value: r.people, kind: 'b' },
+          { value: r.judge, kind: 'a' },
+        ],
+        end: signed(r.gap),
+        aria: `${r.name}: GPT-4 and a person agree ${r.judge.toFixed(1)}%, two people agree ${r.people.toFixed(1)}%, difference ${signed(r.gap)} points, 95% interval ${range(r)}`,
+        tip: `<strong>${r.name}</strong>
+          <span><i class="key key-a"></i>GPT-4 and a person ${r.judge.toFixed(1)}%</span>
+          <span><i class="key key-b"></i>Two people ${r.people.toFixed(1)}%</span>
+          <span>Difference ${signed(r.gap)} points (95% interval ${range(r)})</span>`,
+      })),
+    }),
+  );
+  renderTable(panel.querySelector('[data-table="judge"]'), [
+    { label: 'Category', value: (r) => r.name },
+    { label: 'GPT-4 and a person', numeric: true, value: (r) => `${r.judge.toFixed(1)}%` },
+    { label: 'Two people', numeric: true, value: (r) => `${r.people.toFixed(1)}%` },
+    { label: 'Difference (pts)', numeric: true, value: (r) => signed(r.gap) },
+    { label: '95% interval', numeric: true, value: range },
   ], rows);
 }
 

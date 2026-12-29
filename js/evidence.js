@@ -51,6 +51,19 @@ export const ADAPTIVE_HIGH = [
   ['S12', 0.95, 4.42, 7.99, 98.6, 99.1, 94.0],
 ];
 
+// DataQual docs/evidence/judge-audit/judge_audit.json: GPT-4 as a judge on MT-Bench human votes.
+// [category, judge-person agreement %, person-person agreement %, gap in points, 95% low, 95% high]
+export const JUDGE_AUDIT = [
+  ['Coding', 60.5, 68.6, -8.2, -13.2, -2.9],
+  ['Math', 65.5, 73.3, -7.8, -17.3, 1.8],
+  ['Reasoning', 64.7, 70.9, -6.1, -18.8, 6.6],
+  ['Roleplay', 64.7, 62.9, 1.8, -9.3, 12.8],
+  ['Extraction', 70.9, 67.9, 3.0, -7.4, 13.3],
+  ['STEM', 71.6, 67.0, 4.6, -3.2, 12.4],
+  ['Writing', 60.8, 54.8, 6.1, -0.5, 12.7],
+  ['Humanities', 69.9, 58.7, 11.2, 4.9, 17.5],
+];
+
 // OpsPilot docs/evidence/adaptive_qa_benchmark.json — 40 paired synthetic worlds.
 // Per world: [adaptive review share, adaptive undetected-error rate, error rate with no QA, flat budget-matched error rate]
 export const QA_WORLDS = [

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kevin Veigas — AI Data Operations &amp; Evaluation</title>
-  <meta name="description" content="Kevin Veigas runs annotation, review and evaluation operations for AI, and builds open-source tools that measure label quality, target review effort and decide when a dataset is ready to ship.">
+  <meta name="description" content="Kevin Veigas leads AI data operations at Perit AI, running human-data and model-evaluation projects with 250+ annotators, and builds open-source tools that measure label quality, target review effort and decide when a dataset is ready to ship.">
   <link rel="canonical" href="https://kveigas.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#ffffff">
@@ -25,7 +25,13 @@
     "@type": "Person",
     "name": "Kevin Prashant Veigas",
     "url": "https://kveigas.github.io/",
-    "jobTitle": "AI Data Operations & Evaluation",
+    "jobTitle": "AI Data Operations Team Lead",
+    "worksFor": { "@type": "Organization", "name": "Perit AI" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Nexford University" },
+      { "@type": "CollegeOrUniversity", "name": "Conestoga College" },
+      { "@type": "CollegeOrUniversity", "name": "Visvesvaraya Technological University" }
+    ],
     "homeLocation": { "@type": "Place", "name": "Mangaluru, Karnataka, India" },
     "sameAs": ["https://www.linkedin.com/in/kevinveigas", "https://github.com/kveigas"],
     "knowsAbout": ["AI data operations", "Annotation quality", "Model evaluation", "Technical QA", "Dawid–Skene", "Human-in-the-loop review"]
@@ -44,7 +50,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&family=Inter:opsz,wght@14..32,400..700&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="styles.css?v=2026-10-riviera">
-  <script type="module" src="js/main.js?v=2026-10-warm"></script>
+  <script type="module" src="js/main.js?v=2026-12-judge"></script>
 </head>
 
 <body>
@@ -85,14 +91,15 @@
           <p class="eyebrow">AI data operations · Evaluation · Technical QA</p>
           <h1 id="hero-title">Human data for AI, <em>measured</em>&nbsp;— not assumed.</h1>
           <p class="lede">
-            I’m Kevin Veigas. I run annotation, review and evaluation operations for AI, and build open-source tools that
-            show a team which labels to trust, where review effort pays off, and when a dataset is ready to ship.
+            I’m Kevin Veigas, AI Data Operations Team Lead at Perit AI, where I run human-data and model-evaluation projects
+            with 250+ annotators. I also build open-source tools that show a team which labels to trust, where review effort
+            pays off, and when a dataset is ready to ship.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#work">See the work</a>
             <a class="button button-ghost" href="#contact">Get in touch</a>
           </div>
-          <p class="availability"><span class="pulse" aria-hidden="true"></span>Based in Mangaluru, India · Authorized to work in Canada · Open to remote roles worldwide</p>
+          <p class="availability"><span class="pulse" aria-hidden="true"></span>Based in Mangaluru, India · Authorized to work in Canada</p>
         </div>
 
         <figure class="sim-card" data-hero-sim aria-labelledby="sim-title" aria-describedby="sim-caption">
@@ -138,14 +145,14 @@
       <div class="container">
         <h2 class="visually-hidden" id="impact-title">Selected results from production work</h2>
         <ul class="impact-grid">
-          <li data-reveal><strong>15,000+</strong><span>computer-vision images validated at 99%+ dataset quality</span></li>
-          <li data-reveal><strong>~85% → 93%</strong><span>annotation accuracy after a calibration program I ran</span></li>
-          <li data-reveal><strong>15</strong><span>annotation team members led and coached</span></li>
-          <li data-reveal><strong>19</strong><span>production AI systems monitored in Grafana</span></li>
-          <li data-reveal><strong>~30%</strong><span>shorter QA and rework cycle</span></li>
-          <li data-reveal><strong>~35%</strong><span>faster issue response through drift monitoring</span></li>
+          <li data-reveal><strong>250+</strong><span>annotators and evaluators led at Perit AI</span></li>
+          <li data-reveal><strong>98%+</strong><span>evaluation quality maintained at Perit AI</span></li>
+          <li data-reveal><strong>~75%</strong><span>less rework at Perit AI</span></li>
+          <li data-reveal><strong>~25%</strong><span>faster project cycles at Perit AI</span></li>
+          <li data-reveal><strong>15,000+</strong><span>computer-vision images validated at Maneva</span></li>
+          <li data-reveal><strong>~85% → 93%</strong><span>annotation accuracy after calibration at Maneva</span></li>
         </ul>
-        <p class="impact-note">From my AI data operations contract at Maneva Inc., 2025.</p>
+        <p class="impact-note">Perit AI: current role, since October 2026. Maneva Inc.: contract, 2025.</p>
       </div>
     </section>
 
@@ -156,8 +163,8 @@
           <p class="eyebrow">Selected work</p>
           <h2 id="work-title">Two systems for the human-data loop</h2>
           <p class="section-intro">
-            DataQual decides which labels to trust and when to stop collecting them. OpsPilot runs the campaign that
-            produces them. Both are open source, tested, and published with the evidence behind every claim.
+            DataQual shows which labels, and which AI judges, a team can trust. OpsPilot runs the campaign that
+            produces the labels, and lets you try the rater’s side yourself. Both are open source, tested, and published with the evidence behind every claim.
           </p>
         </header>
 
@@ -170,17 +177,17 @@
               <span class="tag">Python · FastAPI · React</span>
             </div>
             <h3 id="dq-title" class="project-title">DataQual</h3>
-            <p class="project-tagline">Evidence-driven annotation quality, review prioritization and adaptive label collection.</p>
+            <p class="project-tagline">Can you trust an AI judge, or the labels behind it? DataQual measures both.</p>
             <p class="project-body">
-              Turns raw multi-annotator labels into agreement statistics with intervals, consensus under different
-              assumptions (majority vote vs. a from-scratch Dawid–Skene worker model), annotator reliability with
-              credible intervals, explainable disagreement flags and a ranked review queue. Its newest module
-              decides, item by item, whether to stop paying for labels, ask for more, or escalate to an expert.
+              The newest module audits AI judges: it compares GPT-4’s verdicts with 3,355 real human votes, shows
+              where the judge can take over and where people are still needed, and accepts your own votes as a CSV.
+              Underneath is a full annotation-quality workspace: agreement with intervals, a from-scratch Dawid–Skene
+              worker model, annotator reliability, a ranked review queue and adaptive label collection.
             </p>
             <ul class="project-stats">
+              <li><strong>8 of 8</strong><span>published agreement figures for a GPT-4 judge reproduced from the raw human votes</span></li>
               <li><strong>25–63%</strong><span>fewer labels at 7–9 labels per item, within 0.8 accuracy points <em>(exploratory)</em></span></li>
               <li><strong>+27.4 pts</strong><span>accuracy over majority vote when some annotators are adversarial</span></li>
-              <li><strong>100%</strong><span>label parity with the Crowd-Kit reference on a real benchmark</span></li>
             </ul>
             <div class="project-links">
               <button class="button button-primary" type="button" data-open-dialog="case-dataqual">Read the case study</button>
@@ -191,13 +198,26 @@
 
           <div class="evidence-card" data-reveal>
             <div class="evidence-head">
-              <p class="evidence-kicker">Evidence · 12 synthetic scenarios · 5 seeds each</p>
+              <p class="evidence-kicker">Evidence · real human votes and controlled simulations</p>
               <div class="tabs" role="tablist" aria-label="DataQual evidence">
-                <button role="tab" id="tab-savings" aria-controls="panel-savings" aria-selected="true" tabindex="0">Label savings</button>
+                <button role="tab" id="tab-judge" aria-controls="panel-judge" aria-selected="true" tabindex="0">AI judge</button>
+                <button role="tab" id="tab-savings" aria-controls="panel-savings" aria-selected="false" tabindex="-1">Label savings</button>
                 <button role="tab" id="tab-worker" aria-controls="panel-worker" aria-selected="false" tabindex="-1">Model vs. vote</button>              </div>
             </div>
 
-            <div class="evidence-panel" role="tabpanel" id="panel-savings" aria-labelledby="tab-savings" data-panel="savings">
+            <div class="evidence-panel" role="tabpanel" id="panel-judge" aria-labelledby="tab-judge" data-panel="judge">
+              <h4 class="panel-title">Can GPT-4 stand in for a second person?</h4>
+              <p class="panel-summary">On average, yes: GPT-4 agrees with a person 66% of the time, as often as two people agree with each other. The evidence points to coding as the exception, 8 points behind, so that is where human time is best spent.</p>
+              <ul class="legend">
+                <li><span class="key key-a"></span>GPT-4 and a person agree</li>
+                <li><span class="key key-b"></span>Two people agree</li>
+              </ul>
+              <div class="chart-frame" data-chart="judge"></div>
+              <details class="chart-table"><summary>Show the data</summary><div data-table="judge"></div></details>
+              <p class="chart-source">MT-Bench human votes (Zheng et al., 2023, CC BY 4.0), ten prompts per category, so single categories are uncertain; the data table has the intervals. Source: <a href="https://github.com/kveigas/dataqual/blob/main/docs/JUDGE_AUDIT.md" target="_blank" rel="noopener">docs/JUDGE_AUDIT.md</a>.</p>
+            </div>
+
+            <div class="evidence-panel" role="tabpanel" id="panel-savings" aria-labelledby="tab-savings" data-panel="savings" hidden>
               <h4 class="panel-title">How many labels does each item really need?</h4>
               <p class="panel-summary" data-summary="savings" aria-live="polite"></p>
               <div class="controls">
@@ -220,7 +240,7 @@
               <div class="chart-frame" data-chart="savings"></div>
               <p class="chart-note" data-note="savings" hidden>Exploratory design, not pre-registered: the scenarios were re-run with 7–9 labels per item to test whether savings grow with redundancy.</p>
               <details class="chart-table"><summary>Show the data</summary><div data-table="savings"></div></details>
-              <p class="chart-source">Labels per item, averaged over seeds 100–104 (simulator 1.1.0). Source: <a href="https://github.com/kveigas/dataqual/tree/main/docs/evidence" target="_blank" rel="noopener">docs/evidence/adaptive-collection</a>.</p>
+              <p class="chart-source">Labels per item in 12 synthetic scenarios, averaged over five seeds (simulator 1.1.0). Source: <a href="https://github.com/kveigas/dataqual/tree/main/docs/evidence" target="_blank" rel="noopener">docs/evidence/adaptive-collection</a>.</p>
             </div>
 
             <div class="evidence-panel" role="tabpanel" id="panel-worker" aria-labelledby="tab-worker" data-panel="worker-model" hidden>
@@ -239,10 +259,10 @@
 
           <figure class="shot" data-reveal>
             <div class="shot-frame">
-              <img src="assets/dataqual/dataqual-collection.jpg" width="1440" height="900" loading="lazy" decoding="async"
-                alt="DataQual's Label collection view: 80 of 100 items settled, 20 need more labels, none need an expert, with a table of the most uncertain items.">
+              <img src="assets/dataqual/dataqual-judge.jpg" width="1440" height="900" loading="lazy" decoding="async"
+                alt="DataQual's AI judge audit: GPT-4 is about as reliable as a second person on average, with cards for answer order, answer length, its own answers and the replacement test.">
             </div>
-            <figcaption>The Label collection view: settled items stop costing money; the rest show exactly how many more labels they need.</figcaption>
+            <figcaption>The AI judge audit opens with the answer, then shows where the judge can be trusted and why.</figcaption>
           </figure>
         </article>
 
@@ -259,8 +279,12 @@
             <p class="project-body">
               Covers the loop a campaign manager owns: calibration-gated eligibility, quality-aware allocation with a
               recorded reason, a 10-state task machine, keyboard-first QA, escalations, a Monte Carlo completion
-              forecast and five delivery gates. Each operation commits atomically with its audit record. The API is
-              idempotent, so a client can safely retry after a timeout.
+              forecast and five delivery gates. Each operation commits atomically with its audit record.
+            </p>
+            <p class="project-body">
+              New: in the <strong>Rater Studio</strong>, you compare 13 pairs of AI answers, see your own accuracy,
+              consistency and confidence, then use your votes to check automated judges in DataQual. It takes about
+              five minutes.
             </p>
             <ol class="flow" aria-label="Campaign workflow">
               <li>Intake</li><li>Calibrate</li><li>Allocate</li><li>Execute</li><li class="is-key">Adaptive QA</li><li>Escalate</li><li>Deliver</li>
@@ -272,6 +296,7 @@
             </ul>
             <div class="project-links">
               <button class="button button-primary" type="button" data-open-dialog="case-opspilot">Read the case study</button>
+              <a class="button button-ghost" href="https://kveigas.github.io/opspilot/#/rate" target="_blank" rel="noopener">Try the Rater Studio <span class="ext" aria-hidden="true">↗</span></a>
               <a class="button button-ghost" href="https://kveigas.github.io/opspilot/" target="_blank" rel="noopener">Live demo <span class="ext" aria-hidden="true">↗</span></a>
               <a class="button button-ghost" href="https://github.com/kveigas/opspilot" target="_blank" rel="noopener">Source <span class="ext" aria-hidden="true">↗</span></a>
             </div>
@@ -342,56 +367,45 @@
 
         <ol class="timeline">
           <li class="role" data-reveal>
-            <div class="role-when"><span>Jun 2026 – Present</span><span>Remote</span></div>
+            <div class="role-when"><span>Oct 2026 – Present</span></div>
+            <div class="role-body">
+              <h3>AI Data Operations Team Lead <span class="at">· Perit AI</span></h3>
+              <p class="role-focus">Human data and model evaluation at a Y Combinator-backed startup</p>
+              <ul class="role-metrics" aria-label="Perit AI results">
+                <li><strong>250+</strong> annotators and evaluators</li>
+                <li><strong>98%+</strong> quality</li>
+                <li><strong>~75%</strong> less rework</li>
+                <li><strong>~25%</strong> faster cycles</li>
+              </ul>
+              <ul>
+                <li>Lead end-to-end AI data operations across large-scale human-data and model-evaluation projects, managing 250+ annotators and evaluators.</li>
+                <li>Oversee evaluation of AI-generated audio, holding quality at 98%+ through structured rubrics, calibration and continuous monitoring.</li>
+                <li>Cut rework by about 75% and project cycle time by about 25% through active-learning-informed workflows, systematic error analysis and targeted feedback.</li>
+              </ul>
+              <details>
+                <summary>More detail</summary>
+                <ul>
+                  <li>Run contributor sourcing, onboarding, qualification assessments, training, performance evaluation and capacity planning so production can scale.</li>
+                  <li>Manage delivery from client requirements to handover, including budgets, pricing, contributor pay and incentives, operational risks and timelines.</li>
+                  <li>Work with engineers, clients and internal stakeholders to resolve platform issues, improve evaluation workflows and strengthen quality controls.</li>
+                </ul>
+              </details>
+            </div>
+          </li>
+          <li class="role" data-reveal>
+            <div class="role-when"><span>May – Oct 2026</span><span>Remote · Contract, freelance</span></div>
             <div class="role-body">
               <h3>Human Data (BizOps) <span class="at">· micro1</span></h3>
               <p class="role-focus">AI training operations and data review</p>
               <ul>
-                <li>Build multi-application business workflows across Excel, PowerPoint, Word, Teams and Outlook as realistic training tasks for frontier AI agents.</li>
-                <li>Review submitted workflows against detailed rubrics, verifying UI states, task completion, selections and full-desktop context.</li>
+                <li>Built multi-application business workflows across Excel, PowerPoint, Word, Teams and Outlook as realistic training tasks for frontier AI agents.</li>
+                <li>Reviewed submitted workflows against detailed rubrics, verifying UI states, task completion, selections and full-desktop context.</li>
               </ul>
               <details>
                 <summary>More detail</summary>
                 <ul>
-                  <li>Identify workflow inconsistencies, task defects and rubric failures, documented as structured reviewer feedback.</li>
-                  <li>Work as both contributor and reviewer, iterating captured workflows on evaluator feedback to improve consistency.</li>
-                </ul>
-              </details>
-            </div>
-          </li>
-
-          <li class="role" data-reveal>
-            <div class="role-when"><span>2026 – Present</span><span>Remote · Fellowship</span></div>
-            <div class="role-body">
-              <h3>AI Training Fellow, Project Seal <span class="at">· Handshake AI</span></h3>
-              <p class="role-focus">AI evaluation and adversarial research</p>
-              <ul>
-                <li>Design adversarial prompts that expose reasoning failures in frontier models, focusing on information buried in tables, PDFs and images, and on conflicting authoritative sources.</li>
-                <li>Document each failure pattern in structured, evidence-based formats for the research team’s evaluation pipeline.</li>
-              </ul>
-              <details>
-                <summary>More detail</summary>
-                <ul>
-                  <li>Prioritize novel, high-signal failure modes over repeats of known weaknesses.</li>
-                </ul>
-              </details>
-            </div>
-          </li>
-
-          <li class="role" data-reveal>
-            <div class="role-when"><span>Freelance · Project-based</span><span>Remote</span></div>
-            <div class="role-body">
-              <h3>Egocentric Robotics Annotation Coordinator <span class="at">· Outlier AI</span></h3>
-              <p class="role-focus">Egocentric video annotation for robot learning</p>
-              <ul>
-                <li>Annotate first-person (egocentric) video of people performing physical tasks to build robot-learning datasets: segmenting demonstrations into action phases, labeling hand–object interactions and contact, and writing natural-language task descriptions.</li>
-                <li>Apply detailed project guidelines to edge cases such as occluded hands, ambiguous action boundaries and failed attempts, flagging uncertain frames rather than guessing.</li>
-              </ul>
-              <details>
-                <summary>More detail</summary>
-                <ul>
-                  <li>Check annotations for temporal accuracy and guideline consistency, turning recurring issues into clearer labeling decisions.</li>
-                  <li>Engaged project by project, as robotics annotation work becomes available.</li>
+                  <li>Identified workflow inconsistencies, task defects and rubric failures, documented as structured reviewer feedback.</li>
+                  <li>Worked as both contributor and reviewer, iterating captured workflows on evaluator feedback to improve consistency.</li>
                 </ul>
               </details>
             </div>
@@ -460,11 +474,11 @@
         <div class="skills-grid">
           <section class="skill-group" data-reveal aria-labelledby="sk-1">
             <h3 id="sk-1">AI data operations</h3>
-            <ul><li>Dataset validation</li><li>Annotation operations</li><li>Reviewer workflows</li><li>Data quality</li><li>Model monitoring</li><li>Anomaly detection</li></ul>
+            <ul><li>Workforce planning</li><li>Contributor onboarding</li><li>Dataset validation</li><li>Annotation operations</li><li>Reviewer workflows</li><li>Data quality</li><li>Model monitoring</li><li>Anomaly detection</li></ul>
           </section>
           <section class="skill-group" data-reveal aria-labelledby="sk-2">
             <h3 id="sk-2">AI evaluation</h3>
-            <ul><li>Rubric-based evaluation</li><li>Preference ranking</li><li>Calibration</li><li>Inter-annotator agreement</li><li>Disagreement analysis</li><li>Adversarial red-teaming</li></ul>
+            <ul><li>Audio evaluation</li><li>Rubric-based evaluation</li><li>Preference ranking</li><li>Calibration</li><li>Inter-annotator agreement</li><li>Disagreement analysis</li><li>Adversarial red-teaming</li></ul>
           </section>
           <section class="skill-group" data-reveal aria-labelledby="sk-3">
             <h3 id="sk-3">Technical QA</h3>
@@ -472,7 +486,7 @@
           </section>
           <section class="skill-group" data-reveal aria-labelledby="sk-4">
             <h3 id="sk-4">Project operations</h3>
-            <ul><li>Agile delivery</li><li>Stakeholder communication</li><li>KPI reporting</li><li>Documentation</li><li>Jira · Confluence</li><li>Cross-functional coordination</li></ul>
+            <ul><li>Budgeting &amp; pricing</li><li>Agile delivery</li><li>Stakeholder communication</li><li>KPI reporting</li><li>Documentation</li><li>Jira · Confluence</li><li>Cross-functional coordination</li></ul>
           </section>
         </div>
 
@@ -480,7 +494,7 @@
           <section data-reveal aria-labelledby="edu-title">
             <h3 class="subhead" id="edu-title">Education</h3>
             <ul class="edu-list">
-              <li><div><strong>MSc, AI &amp; Technology Management</strong><span>Nexford University · online, U.S.-accredited</span></div><em>In progress</em></li>
+              <li><div><strong>MSc, AI &amp; Technology Management</strong><span>Nexford University · U.S.-accredited</span></div><em>Dec 2026</em></li>
               <li><div><strong>Postgraduate Certificate, IT Project Management</strong><span>Conestoga College · Distinction, Dean’s Honour List</span></div><em>Dec 2024</em></li>
               <li><div><strong>BE, Computer Science</strong><span>Visvesvaraya Technological University · First Class</span></div><em>Sep 2023</em></li>
             </ul>
@@ -507,11 +521,11 @@
       <div class="container contact-inner" data-reveal>
         <p class="eyebrow">Contact</p>
         <h2 id="contact-title">Let’s talk about your human-data pipeline.</h2>
-        <p class="section-intro">I’m looking for roles in AI data operations, evaluation, technical QA and AI project operations. Based in Mangaluru, India · Authorized to work in Canada · Open to remote roles worldwide.</p>
+        <p class="section-intro">Always happy to compare notes on annotation quality, model evaluation and running human-data teams. Based in Mangaluru, India.</p>
         <div class="contact-actions">
           <a class="button button-primary button-lg" href="mailto:kveigas825@gmail.com">kveigas825@gmail.com</a>
           <a class="button button-ghost button-lg" href="https://www.linkedin.com/in/kevinveigas" target="_blank" rel="noopener">LinkedIn <span class="ext" aria-hidden="true">↗</span></a>
-          <a class="button button-ghost button-lg" href="assets/Kevin_Prashant_Veigas_Resume.pdf" target="_blank" rel="noopener" type="application/pdf">Résumé (PDF) <span class="ext" aria-hidden="true">↗</span></a>
+          <a class="button button-ghost button-lg" href="assets/Kevin_Prashant_Veigas_Resume.pdf?v=2026-12" target="_blank" rel="noopener" type="application/pdf">Résumé (PDF) <span class="ext" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -545,6 +559,8 @@
         <section>
           <h3>What I built</h3>
           <div class="cap-grid">
+            <div><h4>AI judge audit</h4><p>Judge–human agreement against human–human agreement by category, plus checks for answer order, answer length and self-preference. Upload your own votes, or bring them from OpsPilot’s Rater Studio.</p></div>
+            <div><h4>Label planning &amp; routing</h4><p>Prediction-powered inference combines a small human sample with cheap judge verdicts, and a routing rule sends people the cases the judge is most likely to get wrong.</p></div>
             <div><h4>Agreement &amp; coverage</h4><p>Percent agreement, pairwise agreement on genuinely shared items and Krippendorff’s alpha, all with bootstrap intervals.</p></div>
             <div><h4>Consensus</h4><p>Majority vote, weighted vote and a from-scratch Dawid–Skene EM model, compared side by side with every item where they disagree.</p></div>
             <div><h4>Annotator reliability</h4><p>Beta-Binomial shrinkage with leave-one-worker-out priors, 95% credible intervals and Dirichlet-smoothed confusion evidence.</p></div>
@@ -556,15 +572,18 @@
         <section>
           <h3>Validation</h3>
           <ul class="check-list">
+            <li><strong>Judge audit.</strong> All eight published MT-Bench agreement figures reproduced with identical vote counts. In resampling tests on the real votes, the combined estimate’s 95% intervals held the true value 94–96% of the time.</li>
+            <li><strong>Small-sample safety.</strong> In simulated uploads, a judge that was truly 11–12 points worse than a person was cleared to label alone in at most about 5% of runs.</li>
             <li><strong>Reference parity.</strong> 100% hard-label parity with the pinned Crowd-Kit Dawid–Skene implementation on a real requirements-annotation benchmark (posterior MAE ≈ 7.7×10⁻¹¹).</li>
             <li><strong>Adaptive collection.</strong> Stopping at 95% confidence matched the accuracy of using every label in all 12 synthetic scenarios, with up to 14% fewer labels at 3–5 labels per item and 25–63% fewer at 7–9 (exploratory).</li>
             <li><strong>Worker model.</strong> Up to +27.4 accuracy points over majority vote when some annotators are adversarial.</li>
-            <li><strong>Engineering.</strong> 131 backend tests at 92.2% branch-inclusive coverage, Ruff and Pyright clean, frontend unit tests and a production build in CI.</li>
+            <li><strong>Engineering.</strong> 166 backend tests at 93% branch-inclusive coverage, Ruff and Pyright clean, frontend unit tests and a production build in CI.</li>
           </ul>
         </section>
         <section>
           <h3>Product</h3>
           <div class="gallery">
+            <figure><img src="assets/dataqual/dataqual-judge.jpg" width="1440" height="900" loading="lazy" alt="AI judge audit for GPT-4 on MT-Bench, with the headline finding and four checks."><figcaption>AI judge audit: the finding first, then the checks behind it.</figcaption></figure>
             <figure><img src="assets/dataqual/dataqual-overview.jpg" width="1440" height="900" loading="lazy" alt="Coverage and agreement view with percent agreement, Krippendorff's alpha with confidence interval, and pairwise agreement table."><figcaption>Coverage and agreement, with intervals and support counts.</figcaption></figure>
             <figure><img src="assets/dataqual/dataqual-consensus.jpg" width="1440" height="900" loading="lazy" alt="Consensus view comparing majority vote and Dawid–Skene labels."><figcaption>Consensus sensitivity: where majority vote and Dawid–Skene disagree.</figcaption></figure>
             <figure><img src="assets/dataqual/dataqual-annotators.jpg" width="1440" height="900" loading="lazy" alt="Annotator view with reliability estimates and credible intervals."><figcaption>Annotator reliability with credible intervals.</figcaption></figure>
@@ -577,7 +596,7 @@
           <h3>Stack</h3>
           <p class="stack">Python 3.12 · FastAPI · DuckDB · Parquet · NumPy/SciPy · React · TypeScript · Vite · Pytest · Pyright · Ruff · Vitest · Playwright · axe</p>
           <h3>Limits I state up front</h3>
-          <p>Synthetic benchmarks with five seeds are not enough for broad claims. The worker model assumes annotators err independently, and its posterior is not a calibrated error probability. The public demo has no authentication: never upload confidential data.</p>
+          <p>The judge example uses models and votes from 2023, so its numbers describe that judge, not newer ones. Synthetic benchmarks with five seeds are not enough for broad claims. The worker model assumes annotators err independently, and its posterior is not a calibrated error probability. The public demo has no authentication: never upload confidential data.</p>
         </section>
       </div>
       <footer class="dialog-foot">
@@ -607,6 +626,8 @@
         <section>
           <h3>What I built</h3>
           <div class="cap-grid">
+            <div><h4>Rater Studio</h4><p>Visitors do real preference ranking: 13 comparisons with planted, checkable differences, three hidden repeats with the answers swapped, and a report on accuracy, consistency, confidence and habits.</p></div>
+            <div><h4>Hand-off to DataQual</h4><p>One click sends the votes to DataQual’s judge audit. Teams can also load their own comparisons and export the votes as CSV.</p></div>
             <div><h4>Decision brief</h4><p>The Today view leads with the next best action, plain-language SLA reasons, a completion forecast and a delivered-quality outlook.</p></div>
             <div><h4>Quality-aware allocation</h4><p>Work goes only to annotators with every required skill, a passed calibration and capacity on the day; urgent work goes to the strongest QA tier. Each allocation records why.</p></div>
             <div><h4>Adaptive, trust-based QA</h4><p>A Beta posterior per annotator sets the tier (trusted 5%, standard 20%, probation 50%, at risk 100%). Inclusion probabilities are stored, so quality is estimated with design weights.</p></div>
@@ -620,12 +641,13 @@
           <ul class="check-list">
             <li><strong>Budget-matched benchmark.</strong> Over 40 paired synthetic workforces, adaptive QA shipped 1.8% undetected errors versus 3.5% for uniform review at the same budget (better in 40 of 40), and needed 43% fewer reviews to match its quality.</li>
             <li><strong>Correctness under failure.</strong> A failure injected mid-workday leaves tasks, reviews and audit records unchanged.</li>
-            <li><strong>Engineering.</strong> 74 backend tests at 95% coverage, Ruff and Pyright clean, 41 frontend unit tests, and Playwright flows with axe accessibility checks on all nine views.</li>
+            <li><strong>Engineering.</strong> 76 backend tests at 95% coverage, Ruff and Pyright clean, 62 frontend unit tests, and Playwright flows with axe accessibility checks on all ten views.</li>
           </ul>
         </section>
         <section>
           <h3>Product</h3>
           <div class="gallery">
+            <figure><img src="assets/opspilot/opspilot-rater.jpg" width="1440" height="900" loading="lazy" alt="Rater Studio comparison screen: a coding question, two answers side by side, and buttons for the better answer and confidence."><figcaption>Rater Studio: compare two answers, then say how sure you are.</figcaption></figure>
             <figure><img src="assets/opspilot/opspilot-quality.jpg" width="1440" height="900" loading="lazy" alt="Quality insights view with the adaptive sampling policy, delivered-accuracy estimate and annotator trust tiers."><figcaption>Quality insights: trust tiers, delivered accuracy and review effort.</figcaption></figure>
             <figure><img src="assets/opspilot/opspilot-allocations.jpg" width="1440" height="900" loading="lazy" alt="Allocation view with qualified capacity and allocation reasons."><figcaption>Allocation with a recorded reason for every assignment.</figcaption></figure>
             <figure><img src="assets/opspilot/opspilot-qa.jpg" width="1440" height="900" loading="lazy" alt="Keyboard-first QA review queue."><figcaption>Keyboard-first QA review and escalations.</figcaption></figure>
@@ -636,7 +658,7 @@
           <h3>Stack</h3>
           <p class="stack">Python 3.12 · FastAPI · SQLAlchemy 2 · Pydantic 2 · SQLite · React 18 · TypeScript · Vite · Tailwind · Pytest · Vitest · Playwright · axe</p>
           <h3>Limits I state up front</h3>
-          <p>All data is synthetic. The QA estimators assume reviewers are correct, the forecast has not been backtested on real throughput, and SLA status is rules-based rather than predictive. Authentication, multi-tenancy and hosted backups are not implemented.</p>
+          <p>Campaign data is synthetic, and the Rater Studio comparisons were written for the demo; they are not a validated skills test. The QA estimators assume reviewers are correct, the forecast has not been backtested on real throughput, and SLA status is rules-based rather than predictive. Authentication, multi-tenancy and hosted backups are not implemented.</p>
         </section>
       </div>
       <footer class="dialog-foot">

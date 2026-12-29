@@ -20,6 +20,7 @@ Chart values come from files committed in the project repositories. Update them 
 
 | Chart | Source |
 | --- | --- |
+| AI judge | `dataqual/docs/evidence/judge-audit/judge_audit.json` |
 | Label savings, worker model vs. vote | `dataqual/docs/evidence/adaptive-collection*/summary.md` |
 | Adaptive QA | `opspilot/docs/evidence/adaptive_qa_benchmark.json` |
 
@@ -39,7 +40,7 @@ Then open <http://localhost:8000>. ES modules do not load from `file://`, so ope
 
 - Repository: <https://github.com/kveigas/kveigas.github.io>
 - Hosting: GitHub Pages from the `main` branch. Pushing to `main` publishes the site.
-- When changing `styles.css` or the scripts, bump the `?v=` query string in `index.html` so returning visitors get the new files.
+- When changing `styles.css` or the scripts, bump the `?v=` query string in `index.html` (and in the `import` lines of `js/main.js` and `js/charts.js`) so returning visitors get the new files.
 
 ## Separate project deployments
 

@@ -1,5 +1,5 @@
 import { initHeroSim } from './hero-sim.js';
-import { mountQaFrontier, mountSavings, mountWorkerModel } from './charts.js';
+import { mountJudgeAudit, mountQaFrontier, mountSavings, mountWorkerModel } from './charts.js?v=2026-12-judge';
 
 const root = document.documentElement;
 
@@ -147,6 +147,7 @@ const safeMount = (node) => {
 };
 const mounts = [
   ['[data-hero-sim]', initHeroSim],
+  ['[data-panel="judge"]', mountJudgeAudit],
   ['[data-panel="savings"]', mountSavings],
   ['[data-panel="worker-model"]', mountWorkerModel],
   ['[data-panel="qa"]', mountQaFrontier],
